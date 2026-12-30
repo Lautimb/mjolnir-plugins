@@ -3,15 +3,15 @@
   "plugins": [
     {
       "id": "azure-devops",
-      "version": "0.3.0",
-      "sha256": "fbc881442b64741e4d09a3e9f6d445c67c98fa768af15068550261037511ccd3",
-      "url": "https://github.com/Lautimb/mjolnir/releases/download/v0.4.1/azure-devops-0.3.0.mjp",
-      "size": 85964,
+      "version": "0.4.0",
+      "sha256": "c7ec96cf7feb6f3d2a462730cb3dc70cf98c7a4452c93ddb049ec79b04aa2cda",
+      "url": "https://github.com/Lautimb/mjolnir/releases/download/v0.5.0/azure-devops-0.4.0.mjp",
+      "size": 88126,
       "manifest": {
         "id": "azure-devops",
-        "version": "0.3.0",
+        "version": "0.4.0",
         "engines": {
-          "mjolnir": ">=0.3.0",
+          "mjolnir": ">=0.5.0",
           "api": 1
         },
         "name": "Azure DevOps",
@@ -102,7 +102,8 @@
                 "features": [
                   "review",
                   "merge",
-                  "inlineComments"
+                  "inlineComments",
+                  "activity"
                 ]
               }
             }
@@ -126,14 +127,14 @@
           "boards": "Boards"
         }
       },
-      "signature": "uqHO/nPXdbsxSR0mAfSSND3RnsaWmVlubxzT/8JGQB0q7upxY2NFVa3cRtkch3BSjsE0vbmJ6hS792iZhSz4Bw=="
+      "signature": "K2DWZJgc7RubDmbZd3QsZIEZDaRWwEGXovbQAx5qgIzJTzRgNZ+KI9anLxyFjUY5C6luijXAx78VGpRAJH47Cg=="
     },
     {
       "id": "http-client",
       "version": "0.1.0",
-      "sha256": "93dc178210aa9929196fff3765da486060b05474a5215cc8f931c4663e65a457",
-      "url": "https://github.com/Lautimb/mjolnir/releases/download/v0.4.1/http-client-0.1.0.mjp",
-      "size": 81200,
+      "sha256": "51090af2ccddf7bf02f94ca10233cf050e1df8c42496ada550621d1e4a19f75d",
+      "url": "https://github.com/Lautimb/mjolnir/releases/download/v0.5.0/http-client-0.1.0.mjp",
+      "size": 81255,
       "manifest": {
         "id": "http-client",
         "version": "0.1.0",
@@ -178,7 +179,7 @@
           "view": "HTTP client"
         }
       },
-      "signature": "OARgPhwIaABgu2I0UH+VRP3M17HK8X1j0a/Ztu5i46p9eQd8U6guO/XWU02jd9ziKCFyBQfZGwE70peaWBJNDg=="
+      "signature": "+c4YCSTmkFj2JddHhPl0/HC3TJT8ILsgkDvzEa7fJkhhGuPRqt0s+KCgFcmWRxFgWiJ9/lK6LeddJvA2I5vHCA=="
     }
   ]
 }
